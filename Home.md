@@ -8,7 +8,7 @@ This wiki contains documentation, configuration guides, and development informat
 
 Check out the current development plans and upcoming features:
 
-👉 **[[Roadmap v1.2.0](https://github.com/FabioMusi04/VS2026-Pokemon/wiki/Roadmap-v1.2.0)]**
+👉 **[[Roadmap v1.2.X](https://github.com/FabioMusi04/VS2026-Pokemon/wiki/Roadmap-v1.2.X)]**
 
 ## 📚 Documentation
 
